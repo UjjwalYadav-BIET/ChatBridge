@@ -90,7 +90,7 @@ Use Emulator or Physical Device (Android 7.0+ recommended)
 
 | Splash Screen                     | Home Screen                   | Dark Mode                     |
 | --------------------------------- | ----------------------------- | ----------------------------- |
-| ![Splash](screenshots/splash.png) | ![Home](screenshots/home.png) | ![Dark](screenshots/dark.png) |
+| ![Splash](screenShots/splash.png) | ![Home](screenshots/home.png) | ![Dark](screenshots/dark.png) |
 
 | Contacts                              | Profile Preview                             | Settings                              |
 | ------------------------------------- | ------------------------------------------- | ------------------------------------- |

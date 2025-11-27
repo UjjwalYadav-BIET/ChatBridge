@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "451767207544",
+    "firebase_url": "https://chatbridge5437-default-rtdb.firebaseio.com",
+    "project_id": "chatbridge5437",
+    "storage_bucket": "chatbridge5437.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451767207544:android:ba5cce8dd4ec9df9edcf8d",
+        "android_client_info": {
+          "package_name": "com.example.chatbridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4ZNro83T81CPOfUhWCVUZkkLCW4LknS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
